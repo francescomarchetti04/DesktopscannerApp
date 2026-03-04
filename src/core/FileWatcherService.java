@@ -2,7 +2,7 @@ package core;
 
 import java.io.IOException;
 import java.nio.file.*;
-
+ 
 public class FileWatcherService implements Runnable {
 
     private final Path folder;
